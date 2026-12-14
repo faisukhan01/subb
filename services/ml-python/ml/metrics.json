@@ -11,6 +11,6 @@
   },
   "n_samples": 6000,
   "n_features": 5,
-  "trained_at": "2026-12-07T14:55:46.672719+00:00",
-  "sklearn_version": "1.9.1"
+  "trained_at": "2026-12-14T20:35:51.915367+00:00",
+  "sklearn_version": "1.10.0"
 }
